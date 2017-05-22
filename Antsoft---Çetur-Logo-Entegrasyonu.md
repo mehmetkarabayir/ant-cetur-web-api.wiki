@@ -21,7 +21,7 @@ Uygulama da 3 adet metot bulunmaktadır.
 Uygulama arayüzüne aktarılacak olan Sarf ve Ambar Fişleri işlemlerinin oluşturulmasında kullanılır. MaterialSlips sınıfı türünden veri bekler. Uygulamayı çağıran taraftan gelecek content-type bilgisine bağlı olarak XML ve JSON geri dönüşler yapabilir, aynı şekilde bu tiplerde gönderilen verileri kabul edebilir. Örnekleri JSON olarak veriyor olacağız.
 
 ### MaterialSlips Sınıfı
-<b>MaterialSlipsType</b> : İşlem tipi bilgisi. (Enum) (Warehouse (Ambar Fişi) = 25, Consumption (Sarf Fişi) = 12)
+<b>MaterialSlipsType</b> : İşlem tipi bilgisi. (Enum) (Warehouse (Ambar Fişi) = 25, Consumption (Sarf Fişi) = 12)<br>
 <b>Date</b> : İşlem tarih bilgisi. (Ör: 2017-05-04)<br>
 <b>SourceWarehouse</b> : Kaynak ambar bilgisi. (Ör: 35)<br>
 <b>SourceCostGroup</b> : Kaynak maliyet grubu. (Ör: 35)<br>
