@@ -27,7 +27,7 @@ Uygulama arayüzüne aktarılacak olan Sarf ve Ambar Fişleri işlemlerinin olu�
 <b>SourceCostGroup</b> : Kaynak maliyet grubu. (Ör: 35)<br>
 <b>DestinationWarehouse</b> : Hedef ambar bilgisi. (Ör: 39)<br>
 <b>DestinationCostGroup</b> : Hedef maliyet grubu. (Ör: 39)<br>
-<b>Currency</b> : Döviz türü bilgisi (Ör: 1)<br>
+<b>Currency</b> : Döviz türü bilgisi (Ör: TRY, USD, EUR)<br>
 <b>LstMaterialSlipsTransactions</b> : Sarf ve Ambar Fişi işlemlerinin detay bilgilerinin tutulduğu jenerik liste türüdür. İçerisinde birden fazla veri olabilir. MaterialSlipsTransactions türünde veri tutar.<br><br>
 
 <b>MaterialSlipsTransactions Sınıfı</b><br>
@@ -46,7 +46,7 @@ Uygulama arayüzüne aktarılacak olan Satınalma ve Alınan Hizmet Fişleri iş
 <b>OhpCode</b> : Masraf merkezi kodu bilgisi. (Ör: CHÜMM-001)<br>
 <b>Description1</b> : Fiş Açıklaması.<br>
 <b>PaymentCode</b> : Ödeme kodu bilgisi. (Ör: 30)<br>
-<b>Currency</b> : Döviz türü bilgisi. (Ör: 1)<br>
+<b>Currency</b> : Döviz türü bilgisi. (Ör: TRY, USD, EUR)<br>
 <b>LstPurchaseInvoiceTransactions</b> : Satınalma ve Alınan Hizmet Fişi işlemlerinin detay bilgilerinin tutulduğu jenerik liste türüdür. İçerisinde birden fazla veri olabilir. PurchaseInvoiceTransactions türünde veri tutar.<br><br>
 
 <b>PurchaseInvoiceTransactions Sınıfı</b><br>
