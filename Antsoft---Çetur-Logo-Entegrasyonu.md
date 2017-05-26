@@ -214,16 +214,16 @@ Content-Type: application/json<br>
 Authorization: Basic YW50c29mdA==<br><br>
 
 <b>Response</b><br>
-status: 200 OK
-Pragma: no-cache
-Date: Fri, 26 May 2017 16:42:59 GMT
-Server: Microsoft-IIS/10.0
-X-AspNet-Version: 4.0.30319
-X-Powered-By: ASP.NET
-Content-Type: application/json; charset=utf-8
-Cache-Control: no-cache
-X-SourceFiles: =?UTF-8?B?QzpcVXNlcnNcTUVITUVUXERvY3VtZW50c1xWaXN1YWwgU3R1ZGlvIDIwMTJcUHJvamVjdHNcQ2V0dXJXZWJBcGlcQ2V0dXJXZWJBcGlcYXBpXEdldFdhcmVob3VzZUxpc3Q=?=
-Content-Length: 120
-Expires: -1
+status: 200 OK<br>
+Pragma: no-cache<br>
+Date: Fri, 26 May 2017 16:42:59 GMT<br>
+Server: Microsoft-IIS/10.0<br>
+X-AspNet-Version: 4.0.30319<br>
+X-Powered-By: ASP.NET<br>
+Content-Type: application/json; charset=utf-8<br>
+Cache-Control: no-cache<br>
+X-SourceFiles: =?UTF-8?B?QzpcVXNlcnNcTUVITUVUXERvY3VtZW50c1xWaXN1YWwgU3R1ZGlvIDIwMTJcUHJvamVjdHNcQ2V0dXJXZWJBcGlcQ2V0dXJXZWJBcGlcYXBpXEdldFdhcmVob3VzZUxpc3Q=?=<br>
+Content-Length: 120<br>
+Expires: -1<br>
 
 [{"LogicalRef":39,"WarehouseId":0,"WarehouseName":"Gebze"},{"LogicalRef":42,"WarehouseId":10,"WarehouseName":"Bilecik"}]
