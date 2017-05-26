@@ -57,7 +57,7 @@ Uygulama arayüzüne aktarılacak olan Satınalma ve Alınan Hizmet Fişleri iş
 <b>Price</b> : Birim fiyat bilgisi. (Ör: 243.48)<br>
 <b>Description</b> : Satır Açıklaması.<br>
 
-### 3- CreateClCard(LogoClCard element)
+### 4- CreateClCard(LogoClCard element)
 Uygulama arayüzüne aktarılacak olan Cari Kart işlemlerinin oluşturulmasında kullanılır. LogoClCard sınıfı türünden veri bekler. Uygulamayı çağıran taraftan gelecek content-type bilgisine bağlı olarak XML ve JSON geri dönüşler yapabilir, aynı şekilde bu tiplerde gönderilen verileri kabul edebilir. Örnekleri JSON olarak veriyor olacağız.
 
 ### LogoClCard Sınıfı
@@ -66,6 +66,9 @@ Uygulama arayüzüne aktarılacak olan Cari Kart işlemlerinin oluşturulmasınd
 <b>Address</b> : Adres bilgisi. (Ör: Kayışdağı)<br>
 <b>TaxNumber</b> : Vergi numarası bilgisi. (Ör: 1234567890)
 <b>TaxOffice</b> : Vergi dairesi bilgisi. (Ör: Kozyatağı)
+
+### 4- GetWarehouseList()
+LOGO'da tanımlı olan Ambar bilgilerini döner. Uygulamayı çağıran taraftan gelecek content-type bilgisine bağlı olarak XML ve JSON geri dönüşler yapabilir, aynı şekilde bu tiplerde gönderilen verileri kabul edebilir. Örnekleri JSON olarak veriyor olacağız.
 
 ## Uygulama Örnekleri
 
@@ -201,3 +204,26 @@ Content-Length: 43<br>
 Expires: -1<br>
 <br>
 {"Code":1,"Message":"Success","FicheNo":20}<br>
+
+
+### GetWarehouseList()
+
+<b>Headers</b><br>
+Host: http://localhost:81/api/GetWarehouseList<br>
+Content-Type: application/json<br>
+Authorization: Basic YW50c29mdA==<br><br>
+
+<b>Response</b><br>
+status: 200 OK
+Pragma: no-cache
+Date: Fri, 26 May 2017 16:42:59 GMT
+Server: Microsoft-IIS/10.0
+X-AspNet-Version: 4.0.30319
+X-Powered-By: ASP.NET
+Content-Type: application/json; charset=utf-8
+Cache-Control: no-cache
+X-SourceFiles: =?UTF-8?B?QzpcVXNlcnNcTUVITUVUXERvY3VtZW50c1xWaXN1YWwgU3R1ZGlvIDIwMTJcUHJvamVjdHNcQ2V0dXJXZWJBcGlcQ2V0dXJXZWJBcGlcYXBpXEdldFdhcmVob3VzZUxpc3Q=?=
+Content-Length: 120
+Expires: -1
+
+[{"LogicalRef":39,"WarehouseId":0,"WarehouseName":"Gebze"},{"LogicalRef":42,"WarehouseId":10,"WarehouseName":"Bilecik"}]
